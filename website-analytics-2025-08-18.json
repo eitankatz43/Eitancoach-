@@ -1,0 +1,61 @@
+{
+  "events": [
+    {
+      "type": "page_view",
+      "label": "Page: /",
+      "timestamp": 1755557698874,
+      "url": "https://7bffdcb7-77d7-4375-b1cc-2864b357a5d9.lovableproject.com/"
+    },
+    {
+      "type": "button_click",
+      "label": "Instagram Share",
+      "timestamp": 1755557926762,
+      "url": "https://7bffdcb7-77d7-4375-b1cc-2864b357a5d9.lovableproject.com/"
+    },
+    {
+      "type": "button_click",
+      "label": "WhatsApp Share",
+      "timestamp": 1755557935828,
+      "url": "https://7bffdcb7-77d7-4375-b1cc-2864b357a5d9.lovableproject.com/"
+    },
+    {
+      "type": "button_click",
+      "label": "LinkedIn Share",
+      "timestamp": 1755557945479,
+      "url": "https://7bffdcb7-77d7-4375-b1cc-2864b357a5d9.lovableproject.com/"
+    },
+    {
+      "type": "button_click",
+      "label": "Twitter Share",
+      "timestamp": 1755557948242,
+      "url": "https://7bffdcb7-77d7-4375-b1cc-2864b357a5d9.lovableproject.com/"
+    },
+    {
+      "type": "button_click",
+      "label": "Facebook Share",
+      "timestamp": 1755557956096,
+      "url": "https://7bffdcb7-77d7-4375-b1cc-2864b357a5d9.lovableproject.com/"
+    },
+    {
+      "type": "button_click",
+      "label": "Copy Link",
+      "timestamp": 1755557963735,
+      "url": "https://7bffdcb7-77d7-4375-b1cc-2864b357a5d9.lovableproject.com/"
+    },
+    {
+      "type": "page_view",
+      "label": "Page: /",
+      "timestamp": 1755558272964,
+      "url": "https://7bffdcb7-77d7-4375-b1cc-2864b357a5d9.lovableproject.com/"
+    }
+  ],
+  "stats": {
+    "totalEvents": 8,
+    "pageViews": 2,
+    "buttonClicks": 6,
+    "whatsappClicks": 0,
+    "phoneClicks": 0,
+    "formSubmits": 0,
+    "lastVisit": "2025-08-18T23:04:32.964Z"
+  }
+}
